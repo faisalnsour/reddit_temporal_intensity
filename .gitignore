@@ -1,0 +1,16 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+*.egg-info/
+data/
+results/
+*.parquet
+*.csv
+*.zst
+*.json.gz
